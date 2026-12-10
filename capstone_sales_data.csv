@@ -1,0 +1,301 @@
+order_id,order_date,region,sales_channel,product,category,quantity,unit_price,discount_pct
+CAP0001,2025-06-27,North,In-store,Smartphone,Electronics,5,498.07,0.05
+CAP0002,2025-08-01,West,Online,Pen Set,Stationery,1,11.14,0
+CAP0003,2025-02-13,West,Online,Notebook,Stationery,4,4.8,0.15
+CAP0004,2025-03-29,South,In-store,Monitor,Electronics,2,186.99,0.1
+CAP0005,2025-05-23,West,Online,Desk,Furniture,5,233.23,0.1
+CAP0006,2025-06-03,West,Online,Desk,Furniture,5,230.98,0.1
+CAP0007,2025-03-13,North,In-store,Notebook,Stationery,3,4.58,0.05
+CAP0008,2025-08-01,East,Online,Headphones,Accessories,6,70.54,0.1
+CAP0009,2025-12-24,South,In-store,Notebook,Stationery,6,5.28,0.2
+CAP0010,2025-01-12,South,In-store,Laptop,Electronics,4,793.22,0.15
+CAP0011,2025-05-29,North,In-store,Headphones,Accessories,1,75.5,0
+CAP0012,2025-01-04,North,Online,Smartphone,Electronics,6,462.02,0
+CAP0013,2025-03-31,North,Online,Headphones,Accessories,6,67.17,0
+CAP0014,2025-05-12,North,Online,Office Chair,Furniture,4,141.66,0
+CAP0015,2025-11-28,South,Online,Laptop,Electronics,7,698.98,0
+CAP0016,2025-06-20,North,In-store,Office Chair,Furniture,2,174.65,0
+CAP0017,2025-04-29,East,In-store,Notebook,Stationery,6,4.9,0
+CAP0018,2025-10-22,North,In-store,Desk,Furniture,2,208.81,0.2
+CAP0019,2025-07-13,East,In-store,Laptop,Electronics,4,719.99,0
+CAP0020,2025-03-19,West,Online,Headphones,Accessories,2,65.46,0.1
+CAP0021,2025-04-12,South,Online,Notebook,Stationery,4,5.49,0.1
+CAP0022,2025-03-30,East,Online,Monitor,Electronics,7,196.76,0.2
+CAP0023,2025-01-17,West,In-store,Headphones,Accessories,6,67.28,0.2
+CAP0024,2025-02-24,North,Online,Laptop,Electronics,3,673.75,0
+CAP0025,2025-04-14,East,Online,Headphones,Accessories,1,72.85,0.05
+CAP0026,2025-07-09,West,Online,Headphones,Accessories,2,73.19,0
+CAP0027,2025-05-09,West,In-store,Desk,Furniture,5,211.34,0.1
+CAP0028,2025-12-04,North,In-store,Office Chair,Furniture,1,169.01,0.15
+CAP0029,2025-02-22,South,Online,Smartphone,Electronics,7,503.11,0
+CAP0030,2025-07-07,North,In-store,Desk,Furniture,7,228.38,0.2
+CAP0031,2025-11-24,West,In-store,Smartphone,Electronics,7,497.6,0.05
+CAP0032,2025-12-02,East,Online,Smartphone,Electronics,6,445.3,0
+CAP0033,2025-09-18,South,In-store,Headphones,Accessories,1,67.05,0.05
+CAP0034,2025-04-19,North,Online,Office Chair,Furniture,4,157.89,0.15
+CAP0035,2025-08-21,East,Online,Office Chair,Furniture,6,154.5,0.15
+CAP0036,2025-09-15,South,Online,Desk,Furniture,6,239.81,0
+CAP0037,2025-11-18,North,Online,Office Chair,Furniture,2,158.98,0.05
+CAP0038,2025-03-15,East,In-store,Pen Set,Stationery,1,9.45,0.2
+CAP0039,2025-02-05,North,In-store,Desk,Furniture,2,198.39,0
+CAP0040,2025-03-29,South,In-store,Headphones,Accessories,4,72.64,0.05
+CAP0041,2025-02-27,North,In-store,Headphones,Accessories,3,75.51,0
+CAP0042,2025-07-30,West,In-store,Headphones,Accessories,1,61.29,0.15
+CAP0043,2025-11-21,East,Online,Office Chair,Furniture,5,163.87,0.2
+CAP0044,2025-05-09,North,In-store,Smartphone,Electronics,6,435.06,0
+CAP0045,2025-02-13,East,Online,Desk,Furniture,7,239.57,0
+CAP0046,2025-12-09,South,Online,Monitor,Electronics,2,210.54,0.05
+CAP0047,2025-04-16,North,In-store,Notebook,Stationery,3,5.13,0
+CAP0048,2025-07-05,North,Online,Headphones,Accessories,3,68.07,0.05
+CAP0049,2025-09-06,North,In-store,Monitor,Electronics,5,194.91,0
+CAP0050,2025-03-02,East,Online,Office Chair,Furniture,2,162.9,0.15
+CAP0051,2025-07-28,North,In-store,Desk,Furniture,5,222.2,0.15
+CAP0052,2025-04-24,South,Online,Smartphone,Electronics,6,505.9,0
+CAP0053,2025-08-13,North,Online,Notebook,Stationery,2,5.14,0
+CAP0054,2025-09-22,North,In-store,Desk,Furniture,2,205.2,0.2
+CAP0055,2025-05-07,East,Online,Desk,Furniture,1,230.4,0.05
+CAP0056,2025-02-08,South,Online,Notebook,Stationery,3,4.69,0.1
+CAP0057,2025-07-15,East,In-store,Headphones,Accessories,2,75.2,0.05
+CAP0058,2025-10-16,East,In-store,Monitor,Electronics,4,198.25,0.15
+CAP0059,2025-06-28,South,Online,Notebook,Stationery,1,4.81,0.15
+CAP0060,2025-11-10,North,Online,Office Chair,Furniture,2,159.51,0.2
+CAP0061,2025-05-01,North,Online,Notebook,Stationery,1,4.4,0.05
+CAP0062,2025-04-03,East,Online,Headphones,Accessories,1,66.67,0.1
+CAP0063,2025-06-05,East,In-store,Headphones,Accessories,6,65.68,0.1
+CAP0064,2025-08-15,North,Online,Notebook,Stationery,3,5.05,0
+CAP0065,2025-10-11,East,Online,Desk,Furniture,3,217.64,0.2
+CAP0066,2025-01-26,West,Online,Notebook,Stationery,6,4.83,0
+CAP0067,2025-08-26,East,Online,Laptop,Electronics,3,678.16,0.1
+CAP0068,2025-01-11,East,Online,Office Chair,Furniture,3,170.59,0
+CAP0069,2025-03-27,South,Online,Laptop,Electronics,6,748.06,0.1
+CAP0070,2025-03-09,North,In-store,Laptop,Electronics,3,801.16,0
+CAP0071,2025-11-24,North,In-store,Smartphone,Electronics,4,438.58,0
+CAP0072,2025-01-31,East,In-store,Monitor,Electronics,1,197.5,0.05
+CAP0073,2025-02-28,East,In-store,Laptop,Electronics,7,675.99,0
+CAP0074,2025-08-25,East,Online,Headphones,Accessories,4,69.61,0.15
+CAP0075,2025-09-19,South,In-store,Smartphone,Electronics,4,482.85,0.2
+CAP0076,2025-04-08,East,Online,Notebook,Stationery,6,5.51,0.15
+CAP0077,2025-09-19,North,Online,Laptop,Electronics,1,669.99,0
+CAP0078,2025-10-16,West,In-store,Desk,Furniture,6,210.71,0.1
+CAP0079,2025-09-30,North,Online,Smartphone,Electronics,6,505.24,0.05
+CAP0080,2025-10-15,North,In-store,Pen Set,Stationery,4,10.68,0.05
+CAP0081,2025-05-19,West,In-store,Pen Set,Stationery,4,10.32,0
+CAP0082,2025-07-13,East,Online,Office Chair,Furniture,7,143.07,0.1
+CAP0083,2025-09-18,West,Online,Notebook,Stationery,5,4.82,0
+CAP0084,2025-05-30,East,Online,Desk,Furniture,5,243.86,0.2
+CAP0085,2025-08-01,West,Online,Notebook,Stationery,5,4.75,0
+CAP0086,2025-03-19,West,Online,Smartphone,Electronics,6,445.02,0
+CAP0087,2025-06-08,South,In-store,Office Chair,Furniture,3,164.91,0.15
+CAP0088,2025-10-11,North,In-store,Desk,Furniture,1,245.1,0.15
+CAP0089,2025-05-22,East,In-store,Office Chair,Furniture,3,177.39,0
+CAP0090,2025-12-15,North,In-store,Office Chair,Furniture,3,164.68,0.2
+CAP0091,2025-06-09,North,Online,Desk,Furniture,4,205.41,0.1
+CAP0092,2025-03-12,North,In-store,Monitor,Electronics,2,211.11,0.1
+CAP0093,2025-12-03,North,In-store,Laptop,Electronics,1,767.66,0
+CAP0094,2025-01-08,North,In-store,Office Chair,Furniture,1,174.85,0.15
+CAP0095,2025-08-28,South,Online,Office Chair,Furniture,6,150.09,0.15
+CAP0096,2025-05-24,West,In-store,Pen Set,Stationery,6,8.97,0
+CAP0097,2025-05-02,South,In-store,Monitor,Electronics,4,197.97,0.05
+CAP0098,2025-10-31,North,In-store,Office Chair,Furniture,2,148.52,0.1
+CAP0099,2025-05-05,East,In-store,Desk,Furniture,5,245.07,0.15
+CAP0100,2025-08-05,East,In-store,Desk,Furniture,4,216.34,0.05
+CAP0101,2025-12-02,South,Online,Office Chair,Furniture,3,155.82,0.1
+CAP0102,2025-12-06,East,In-store,Headphones,Accessories,4,66.93,0
+CAP0103,2025-03-22,East,In-store,Desk,Furniture,1,223.36,0.2
+CAP0104,2025-04-24,North,Online,Office Chair,Furniture,1,155.93,0
+CAP0105,2025-04-13,West,In-store,Office Chair,Furniture,4,170.23,0.2
+CAP0106,2025-06-25,West,Online,Pen Set,Stationery,1,9.63,0.05
+CAP0107,2025-06-12,East,In-store,Laptop,Electronics,6,748.89,0.05
+CAP0108,2025-01-31,West,Online,Smartphone,Electronics,3,513.16,0.15
+CAP0109,2025-11-03,West,Online,Pen Set,Stationery,2,9.82,0.15
+CAP0110,2025-02-16,North,Online,Pen Set,Stationery,4,10.69,0.2
+CAP0111,2025-04-04,West,In-store,Monitor,Electronics,2,178.41,0.2
+CAP0112,2025-06-07,West,Online,Office Chair,Furniture,3,143.99,0.05
+CAP0113,2025-02-15,North,Online,Office Chair,Furniture,2,153.48,0.15
+CAP0114,2025-11-27,North,Online,Headphones,Accessories,5,64.53,0.1
+CAP0115,2025-04-24,South,Online,Laptop,Electronics,2,805.11,0.1
+CAP0116,2025-12-26,North,In-store,Laptop,Electronics,2,709.45,0
+CAP0117,2025-02-04,South,Online,Laptop,Electronics,7,768.42,0.15
+CAP0118,2025-12-29,East,In-store,Headphones,Accessories,1,69.02,0.15
+CAP0119,2025-06-12,North,In-store,Monitor,Electronics,1,181.97,0
+CAP0120,2025-08-31,East,Online,Desk,Furniture,4,211.75,0.05
+CAP0121,2025-09-01,East,In-store,Monitor,Electronics,7,171.58,0
+CAP0122,2025-04-12,North,In-store,Desk,Furniture,6,214.77,0
+CAP0123,2025-02-14,West,Online,Laptop,Electronics,2,804.31,0.2
+CAP0124,2025-06-02,South,In-store,Office Chair,Furniture,2,150.75,0.15
+CAP0125,2025-09-09,South,Online,Smartphone,Electronics,7,446.23,0.1
+CAP0126,2025-01-15,West,Online,Monitor,Electronics,4,210.03,0.05
+CAP0127,2025-12-11,North,In-store,Office Chair,Furniture,5,167.5,0.1
+CAP0128,2025-04-16,North,In-store,Monitor,Electronics,1,208.54,0.05
+CAP0129,2025-01-13,South,In-store,Monitor,Electronics,4,195.19,0.2
+CAP0130,2025-08-23,East,Online,Smartphone,Electronics,7,512.38,0
+CAP0131,2025-05-19,East,Online,Notebook,Stationery,2,5.43,0.1
+CAP0132,2025-12-31,South,Online,Laptop,Electronics,2,771.27,0.15
+CAP0133,2025-05-14,West,Online,Pen Set,Stationery,5,10.45,0.05
+CAP0134,2025-01-24,East,In-store,Laptop,Electronics,5,731.98,0.1
+CAP0135,2025-11-01,West,Online,Desk,Furniture,5,211.84,0
+CAP0136,2025-03-01,South,In-store,Smartphone,Electronics,7,412.59,0.05
+CAP0137,2025-10-25,North,In-store,Office Chair,Furniture,1,168.94,0.15
+CAP0138,2025-12-30,South,Online,Headphones,Accessories,5,71.83,0
+CAP0139,2025-01-18,West,Online,Headphones,Accessories,2,65.74,0
+CAP0140,2025-05-01,East,In-store,Smartphone,Electronics,1,418.36,0.15
+CAP0141,2025-08-10,South,Online,Pen Set,Stationery,2,9.82,0.15
+CAP0142,2025-10-20,West,Online,Smartphone,Electronics,2,493.93,0
+CAP0143,2025-08-22,South,Online,Headphones,Accessories,2,71.76,0.1
+CAP0144,2025-09-17,South,In-store,Pen Set,Stationery,5,10.95,0
+CAP0145,2025-12-07,South,Online,Headphones,Accessories,3,62.29,0.05
+CAP0146,2025-04-04,West,Online,Office Chair,Furniture,3,146.26,0.15
+CAP0147,2025-04-12,West,In-store,Desk,Furniture,3,207.45,0.2
+CAP0148,2025-09-26,East,In-store,Pen Set,Stationery,4,10.54,0.15
+CAP0149,2025-06-09,East,Online,Headphones,Accessories,4,75.21,0.05
+CAP0150,2025-09-12,South,In-store,Monitor,Electronics,2,183.14,0.05
+CAP0151,2025-05-31,East,Online,Headphones,Accessories,7,74.48,0.05
+CAP0152,2025-02-08,South,In-store,Smartphone,Electronics,4,419.13,0.05
+CAP0153,2025-10-23,West,Online,Office Chair,Furniture,7,168.19,0.15
+CAP0154,2025-05-16,West,Online,Desk,Furniture,3,200.63,0.1
+CAP0155,2025-09-28,East,In-store,Pen Set,Stationery,5,10.81,0
+CAP0156,2025-01-20,East,In-store,Pen Set,Stationery,4,11.03,0
+CAP0157,2025-07-14,East,In-store,Monitor,Electronics,1,207.95,0
+CAP0158,2025-02-08,East,In-store,Pen Set,Stationery,1,10.0,0.15
+CAP0159,2025-02-09,North,In-store,Pen Set,Stationery,4,10.51,0.2
+CAP0160,2025-11-24,South,In-store,Monitor,Electronics,2,209.1,0.2
+CAP0161,2025-01-22,South,In-store,Office Chair,Furniture,1,158.26,0
+CAP0162,2025-09-13,North,In-store,Headphones,Accessories,7,63.1,0
+CAP0163,2025-10-25,South,Online,Laptop,Electronics,4,692.13,0.15
+CAP0164,2025-04-17,South,In-store,Desk,Furniture,1,193.94,0.15
+CAP0165,2025-02-09,South,In-store,Headphones,Accessories,5,70.14,0.15
+CAP0166,2025-10-26,West,Online,Smartphone,Electronics,1,505.4,0.05
+CAP0167,2025-06-01,East,Online,Pen Set,Stationery,4,10.67,0.1
+CAP0168,2025-02-13,North,In-store,Notebook,Stationery,6,4.67,0.1
+CAP0169,2025-07-23,South,Online,Office Chair,Furniture,3,150.71,0.2
+CAP0170,2025-06-21,East,In-store,Laptop,Electronics,4,772.98,0.2
+CAP0171,2025-11-04,West,Online,Monitor,Electronics,1,172.83,0.05
+CAP0172,2025-08-12,North,In-store,Office Chair,Furniture,6,178.39,0.15
+CAP0173,2025-02-28,West,In-store,Headphones,Accessories,3,61.08,0.1
+CAP0174,2025-12-15,North,In-store,Office Chair,Furniture,6,162.92,0
+CAP0175,2025-12-30,East,Online,Monitor,Electronics,6,174.04,0
+CAP0176,2025-11-27,East,In-store,Headphones,Accessories,5,70.55,0
+CAP0177,2025-02-01,East,In-store,Notebook,Stationery,7,5.01,0.15
+CAP0178,2025-11-07,West,Online,Pen Set,Stationery,6,9.26,0.15
+CAP0179,2025-04-16,North,Online,Desk,Furniture,2,211.28,0.15
+CAP0180,2025-08-29,East,In-store,Monitor,Electronics,3,171.88,0
+CAP0181,2025-03-11,East,Online,Headphones,Accessories,4,72.01,0.1
+CAP0182,2025-02-06,East,In-store,Headphones,Accessories,6,64.93,0.05
+CAP0183,2025-12-10,North,Online,Desk,Furniture,5,243.82,0.05
+CAP0184,2025-07-15,West,In-store,Headphones,Accessories,7,72.41,0
+CAP0185,2025-01-16,South,In-store,Desk,Furniture,7,244.56,0.05
+CAP0186,2025-02-17,West,Online,Office Chair,Furniture,2,163.97,0.05
+CAP0187,2025-03-03,North,Online,Notebook,Stationery,7,5.02,0.05
+CAP0188,2025-12-22,East,Online,Headphones,Accessories,5,68.86,0
+CAP0189,2025-01-05,South,Online,Laptop,Electronics,2,738.37,0
+CAP0190,2025-10-20,East,Online,Pen Set,Stationery,2,10.92,0
+CAP0191,2025-09-10,West,In-store,Office Chair,Furniture,2,144.7,0.2
+CAP0192,2025-05-20,South,In-store,Smartphone,Electronics,3,497.74,0
+CAP0193,2025-01-28,West,Online,Office Chair,Furniture,6,147.27,0
+CAP0194,2025-05-30,North,In-store,Notebook,Stationery,5,5.03,0
+CAP0195,2025-02-05,East,In-store,Laptop,Electronics,7,738.14,0
+CAP0196,2025-09-14,North,In-store,Headphones,Accessories,7,75.41,0.2
+CAP0197,2025-06-05,East,In-store,Notebook,Stationery,7,5.07,0
+CAP0198,2025-05-19,South,Online,Smartphone,Electronics,6,441.75,0
+CAP0199,2025-05-17,East,Online,Headphones,Accessories,1,61.19,0
+CAP0200,2025-05-18,North,Online,Office Chair,Furniture,5,154.61,0
+CAP0201,2025-06-26,South,Online,Desk,Furniture,4,236.4,0.1
+CAP0202,2025-12-14,East,In-store,Office Chair,Furniture,1,141.62,0.15
+CAP0203,2025-04-25,North,Online,Smartphone,Electronics,6,421.37,0.2
+CAP0204,2025-09-04,North,Online,Office Chair,Furniture,6,164.71,0.15
+CAP0205,2025-02-12,North,Online,Desk,Furniture,1,241.13,0
+CAP0206,2025-03-22,East,Online,Desk,Furniture,5,240.22,0.2
+CAP0207,2025-06-20,West,Online,Pen Set,Stationery,1,9.17,0
+CAP0208,2025-06-08,South,In-store,Office Chair,Furniture,1,167.5,0.2
+CAP0209,2025-01-06,West,In-store,Headphones,Accessories,4,68.57,0.2
+CAP0210,2025-10-29,North,In-store,Smartphone,Electronics,6,450.97,0
+CAP0211,2025-05-13,East,Online,Pen Set,Stationery,3,9.52,0
+CAP0212,2025-12-04,North,Online,Notebook,Stationery,4,4.4,0
+CAP0213,2025-09-12,North,Online,Pen Set,Stationery,6,9.12,0.15
+CAP0214,2025-06-18,West,Online,Headphones,Accessories,1,69.08,0.15
+CAP0215,2025-10-25,South,In-store,Notebook,Stationery,5,4.5,0.05
+CAP0216,2025-11-14,East,In-store,Pen Set,Stationery,1,10.83,0.15
+CAP0217,2025-02-05,East,Online,Pen Set,Stationery,2,11.09,0.1
+CAP0218,2025-08-02,West,In-store,Smartphone,Electronics,4,431.82,0.1
+CAP0219,2025-05-04,North,In-store,Notebook,Stationery,2,5.58,0.1
+CAP0220,2025-12-03,South,In-store,Monitor,Electronics,7,200.74,0.15
+CAP0221,2025-01-23,East,In-store,Pen Set,Stationery,6,10.08,0
+CAP0222,2025-07-29,East,In-store,Monitor,Electronics,6,201.65,0.2
+CAP0223,2025-07-30,East,Online,Office Chair,Furniture,7,164.92,0.1
+CAP0224,2025-09-26,East,In-store,Smartphone,Electronics,6,464.81,0.05
+CAP0225,2025-05-31,South,Online,Desk,Furniture,3,212.72,0.05
+CAP0226,2025-10-04,West,In-store,Monitor,Electronics,6,202.81,0
+CAP0227,2025-03-05,South,Online,Monitor,Electronics,7,199.37,0.15
+CAP0228,2025-09-23,East,Online,Smartphone,Electronics,2,411.49,0
+CAP0229,2025-06-22,South,In-store,Laptop,Electronics,5,668.55,0.05
+CAP0230,2025-07-08,South,In-store,Laptop,Electronics,1,654.83,0.15
+CAP0231,2025-03-09,West,Online,Monitor,Electronics,5,186.41,0.05
+CAP0232,2025-11-29,North,In-store,Office Chair,Furniture,5,169.79,0.15
+CAP0233,2025-01-23,North,Online,Pen Set,Stationery,6,9.51,0
+CAP0234,2025-02-08,East,Online,Smartphone,Electronics,6,449.29,0.2
+CAP0235,2025-10-15,West,In-store,Office Chair,Furniture,2,157.39,0.15
+CAP0236,2025-06-30,West,Online,Notebook,Stationery,2,5.47,0
+CAP0237,2025-07-26,West,Online,Monitor,Electronics,3,193.17,0
+CAP0238,2025-10-28,North,In-store,Notebook,Stationery,2,4.48,0.1
+CAP0239,2025-12-01,South,Online,Smartphone,Electronics,4,467.58,0
+CAP0240,2025-02-13,North,Online,Pen Set,Stationery,5,9.38,0.1
+CAP0241,2025-10-11,North,In-store,Office Chair,Furniture,1,170.59,0
+CAP0242,2025-09-15,East,In-store,Desk,Furniture,4,244.54,0.05
+CAP0243,2025-04-17,North,Online,Desk,Furniture,3,219.7,0.2
+CAP0244,2025-06-14,East,In-store,Pen Set,Stationery,4,9.68,0.2
+CAP0245,2025-07-30,West,In-store,Desk,Furniture,4,224.04,0.05
+CAP0246,2025-03-20,North,In-store,Monitor,Electronics,3,170.45,0.1
+CAP0247,2025-03-25,North,Online,Notebook,Stationery,6,4.52,0.1
+CAP0248,2025-09-26,South,In-store,Pen Set,Stationery,6,10.21,0
+CAP0249,2025-09-14,South,Online,Notebook,Stationery,1,4.57,0.2
+CAP0250,2025-04-05,North,Online,Office Chair,Furniture,7,175.95,0
+CAP0251,2025-09-22,South,Online,Monitor,Electronics,5,177.93,0.15
+CAP0252,2025-05-01,West,Online,Laptop,Electronics,7,803.37,0.1
+CAP0253,2025-07-18,South,Online,Office Chair,Furniture,4,151.33,0.2
+CAP0254,2025-01-14,South,Online,Monitor,Electronics,5,200.88,0.05
+CAP0255,2025-12-28,East,In-store,Laptop,Electronics,4,793.7,0
+CAP0256,2025-01-09,West,In-store,Desk,Furniture,7,234.73,0
+CAP0257,2025-07-03,North,In-store,Smartphone,Electronics,7,431.6,0.05
+CAP0258,2025-08-14,West,In-store,Smartphone,Electronics,5,422.86,0.15
+CAP0259,2025-02-06,South,Online,Smartphone,Electronics,2,508.56,0.15
+CAP0260,2025-05-17,East,In-store,Monitor,Electronics,5,186.24,0
+CAP0261,2025-04-18,East,Online,Headphones,Accessories,7,71.68,0.1
+CAP0262,2025-03-03,West,Online,Smartphone,Electronics,5,475.09,0
+CAP0263,2025-09-18,West,In-store,Laptop,Electronics,7,756.21,0.1
+CAP0264,2025-01-22,South,In-store,Office Chair,Furniture,7,172.07,0.2
+CAP0265,2025-12-28,South,Online,Monitor,Electronics,4,199.62,0.15
+CAP0266,2025-10-24,North,In-store,Headphones,Accessories,6,73.32,0.15
+CAP0267,2025-02-16,North,Online,Pen Set,Stationery,3,11.12,0.1
+CAP0268,2025-04-30,West,Online,Desk,Furniture,3,235.14,0
+CAP0269,2025-07-16,North,In-store,Desk,Furniture,7,207.09,0.05
+CAP0270,2025-12-29,West,Online,Pen Set,Stationery,4,9.36,0.15
+CAP0271,2025-09-10,East,In-store,Monitor,Electronics,2,178.91,0
+CAP0272,2025-12-26,East,Online,Monitor,Electronics,1,187.83,0.15
+CAP0273,2025-09-23,East,Online,Notebook,Stationery,3,5.05,0.1
+CAP0274,2025-07-05,South,In-store,Office Chair,Furniture,6,164.53,0.2
+CAP0275,2025-03-01,East,In-store,Headphones,Accessories,4,68.76,0.05
+CAP0276,2025-02-05,North,In-store,Headphones,Accessories,3,73.25,0.1
+CAP0277,2025-12-05,South,In-store,Pen Set,Stationery,3,10.47,0
+CAP0278,2025-08-03,East,In-store,Smartphone,Electronics,6,511.21,0
+CAP0279,2025-05-12,North,In-store,Desk,Furniture,3,196.11,0
+CAP0280,2025-08-21,North,In-store,Pen Set,Stationery,2,9.21,0
+CAP0281,2025-03-03,North,Online,Pen Set,Stationery,3,9.31,0.1
+CAP0282,2025-02-10,West,In-store,Office Chair,Furniture,4,156.35,0.05
+CAP0283,2025-12-21,South,Online,Headphones,Accessories,3,61.62,0.15
+CAP0284,2025-10-21,North,Online,Pen Set,Stationery,5,10.26,0.15
+CAP0285,2025-09-13,North,Online,Office Chair,Furniture,6,174.01,0.05
+CAP0286,2025-01-29,North,In-store,Smartphone,Electronics,5,452.02,0
+CAP0287,2025-10-27,South,Online,Notebook,Stationery,4,5.48,0.1
+CAP0288,2025-12-19,South,In-store,Smartphone,Electronics,7,497.42,0.05
+CAP0289,2025-07-23,South,Online,Pen Set,Stationery,2,10.71,0.2
+CAP0290,2025-12-10,West,Online,Laptop,Electronics,1,667.34,0.2
+CAP0291,2025-09-08,North,In-store,Pen Set,Stationery,7,8.86,0
+CAP0292,2025-01-24,North,Online,Laptop,Electronics,5,715.16,0.05
+CAP0293,2025-06-24,North,Online,Headphones,Accessories,5,70.79,0.05
+CAP0294,2025-04-21,South,Online,Laptop,Electronics,5,689.91,0
+CAP0295,2025-03-26,East,Online,Desk,Furniture,1,200.55,0.2
+CAP0296,2025-05-05,North,Online,Pen Set,Stationery,4,11.05,0.2
+CAP0297,2025-08-10,East,Online,Headphones,Accessories,6,75.27,0
+CAP0298,2025-11-03,South,In-store,Notebook,Stationery,2,5.2,0.15
+CAP0299,2025-12-22,East,Online,Headphones,Accessories,2,62.47,0.15
+CAP0300,2025-10-09,South,Online,Pen Set,Stationery,3,10.14,0
